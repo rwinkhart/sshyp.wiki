@@ -12,4 +12,4 @@ The second method is to download the *.pkg.tar.zst from the latest tagged releas
 
 `pacman -U <path/to/*.pkg.tar.zst/file>`
 ***
-After using one of the methods above, sshyp is now installed - run sshyp tweak to get started!
+After using one of the methods above, sshyp is now installed - run `sshyp tweak` to get started!
