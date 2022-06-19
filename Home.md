@@ -1,1 +1,3 @@
-Welcome to the sshyp wiki!
+Installation Instructions
+
+Usage Instructions
