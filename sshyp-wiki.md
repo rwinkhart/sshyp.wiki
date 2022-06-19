@@ -1,3 +1,0 @@
-Installation Instructions
-
-Usage Instructions
