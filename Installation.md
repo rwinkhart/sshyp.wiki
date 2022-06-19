@@ -8,4 +8,4 @@ Debian/Ubuntu
 
 Red Hat/Fedora
 
-Termux
+Termux (Android)
