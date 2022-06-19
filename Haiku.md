@@ -8,4 +8,4 @@
 
 3. sshyp is now installed - run `sshyp tweak` to get started!
 
-If your Haiku system is missing dependencies, such as gnupg or Python, an internet connection will be required for installation.
+If your Haiku system is missing dependencies, an internet connection will be required for installation.
