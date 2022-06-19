@@ -4,7 +4,7 @@
 
    **or**
 
-   Run "pkgman install <path/to/*.hpkg/file>
+   Run `pkgman install <path/to/*.hpkg/file>`
 
 3. sshyp is now installed - run "sshyp tweak" to get started!
 
