@@ -1,3 +1,5 @@
+The FreeBSD package is actively tested on the latest version of GhostBSD and should be fully functional on at least FreeBSD 13+.
+***
 1. Download the *.pkg file from the [latest tagged release of sshyp](https://github.com/rwinkhart/sshyp/releases)
 
 2. Run `sudo pkg add <path/to/*.pkg/file>`
