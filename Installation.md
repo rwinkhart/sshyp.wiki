@@ -4,8 +4,8 @@
 
 [Arch Linux](https://github.com/rwinkhart/sshyp/wiki/Arch)
 
-[Debian/Ubuntu Linux](https://github.com/rwinkhart/sshyp/wiki/Debian)
+[Debian/Ubuntu Linux](https://github.com/rwinkhart/sshyp/wiki/Debian&Ubuntu)
 
-[Red Hat/Fedora Linux](https://github.com/rwinkhart/sshyp/wiki/RedHat)
+[Fedora Linux](https://github.com/rwinkhart/sshyp/wiki/Fedora)
 
 [Termux (Android)](https://github.com/rwinkhart/sshyp/wiki/Termux)
