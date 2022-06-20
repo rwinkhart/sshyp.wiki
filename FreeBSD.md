@@ -1,6 +1,6 @@
 1. Download the *.pkg file from the [latest tagged release of sshyp](https://github.com/rwinkhart/sshyp/releases)
 
-2. Run `pkg add <path/to/*.pkg/file>`
+2. Run `sudo pkg add <path/to/*.pkg/file>`
 
    ^ the install may fail if you are missing any dependencies - please install the dependencies reported by the package manager and try again
 
