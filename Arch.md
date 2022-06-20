@@ -8,7 +8,7 @@ cd sshyp
 makepkg -si
 ```
 ***
-The second method is to download the *.pkg.tar.zst from the latest tagged release of sshyp and run:
+The second method is to download the *.pkg.tar.zst from the [latest tagged release of sshyp](https://github.com/rwinkhart/sshyp/releases) and run:
 
 `pacman -U <path/to/*.pkg.tar.zst/file>`
 ***
