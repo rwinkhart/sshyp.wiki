@@ -1,3 +1,5 @@
+The Termux package is actively tested with the latest versions of Termux+Termux:API (F-Droid versions) on LineageOS 18.1.
+***
 1. Install the Termux application from [F-Droid](https://f-droid.org/en/packages/com.termux/)
 
 2. Install the Termux API from [F-Droid](https://f-droid.org/en/packages/com.termux.api/) (for clipboard support)
