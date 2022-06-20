@@ -1,0 +1,1 @@
+Read the manpage with `man sshyp`, or [preview it on GitHub](https://github.com/rwinkhart/sshyp/blob/main/extra/manpage).
