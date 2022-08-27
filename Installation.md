@@ -2,6 +2,8 @@
 
 [FreeBSD](https://github.com/rwinkhart/sshyp/wiki/FreeBSD)
 
+[Alpine Linux](https://github.com/rwinkhart/sshyp/wiki/Alpine)
+
 [Arch Linux](https://github.com/rwinkhart/sshyp/wiki/Arch)
 
 [Debian/Ubuntu Linux](https://github.com/rwinkhart/sshyp/wiki/Debian&Ubuntu)
