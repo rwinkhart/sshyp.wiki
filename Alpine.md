@@ -5,3 +5,5 @@ The Alpine Linux package is actively tested on Alpine Linux (edge) and postmarke
 2. Run `doas apk add <path/to/*.apk/file`
 
 3. sshyp is now installed - run `sshyp tweak` to get started!
+***
+Creating a package from an APKBUILD? Just use `abuild -r` in the same directory as the APKBUILD.
