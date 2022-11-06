@@ -1,4 +1,4 @@
-**Note:** Bash completions can be enabled by installing your distribution's 'bash-completion' package and restarting your terminal.
+**Note:** Bash completions can be enabled by installing your distribution's "bash-completion" package and restarting your terminal.
 
 [Haiku](https://github.com/rwinkhart/sshyp/wiki/Haiku)
 
