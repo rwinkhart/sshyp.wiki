@@ -1,4 +1,4 @@
-Please note that color in the default terminal seems to only be working on Haiku Nightly as of now (not a tagged release, like R1 Beta 3).
+Please note that sshyp only works fully on Haiku Nightly as of now (gpg pinentry and colors in the default terminal are broken in R1 Beta 3).
 
 As such, the Haiku package is currently targeting Haiku Nightly until the release of R1 Beta 4.
 ***
