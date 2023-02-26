@@ -1,4 +1,4 @@
-The Termux package is actively tested with the latest versions of Termux+Termux:API (F-Droid versions) on LineageOS 20.
+The Termux package is no longer actively tested. Attempts to maintain compatibility are made and it should be fully functional on the latest versions of Termux+Termux:API (F-Droid versions).
 ***
 1. Install the Termux application from [F-Droid](https://f-droid.org/en/packages/com.termux/)
 
