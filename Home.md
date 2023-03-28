@@ -2,4 +2,4 @@
 
 [Usage Instructions](https://github.com/rwinkhart/sshyp/wiki/Usage)
 
-[Completions Troubleshooting](https://github.com/rwinkhart/sshyp/wiki/Completions)
+[Shell Completions Troubleshooting](https://github.com/rwinkhart/sshyp/wiki/Completions)
