@@ -1,4 +1,4 @@
-The Alpine Linux package is actively tested on postmarketOS (edge) and the latest stable release of Alpine Linux.
+The Alpine Linux package is actively tested on the latest stable release of Alpine Linux.
 ***
 1. Download the *.apk file from the [latest tagged release of sshyp](https://github.com/rwinkhart/sshyp/releases)
 
