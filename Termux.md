@@ -6,7 +6,7 @@ ZSH completions do not work by default on Termux and need to be manually sourced
 
 2. Install the Termux API from [F-Droid](https://f-droid.org/en/packages/com.termux.api/) (for clipboard support)
 
-3. From within Termux, run `curl -L <github/link/to/latest/*_termux.deb/file> -o sshyp.deb`
+3. From within Termux, run `curl -L <github/link/to/latest/*_termux.deb> -o sshyp.deb`
 
    ^ copy the required download link from the [latest tagged release of sshyp](https://github.com/rwinkhart/sshyp/releases)
 
