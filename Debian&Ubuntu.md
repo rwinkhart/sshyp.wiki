@@ -4,6 +4,6 @@ The Debian/Ubuntu package is actively tested on Ubuntu 22.04 LTS and has been kn
 
    ^ do not download the version ending in *_termux.deb by mistake!
 
-2. Run `sudo dpkg -i <path/to/*.deb/file>; sudo apt install -f`
+2. Run `sudo dpkg -i <path/to/*.deb>; sudo apt install -f`
 
 3. sshyp is now installed - run `sshyp tweak` to get started!
