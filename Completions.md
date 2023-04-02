@@ -4,6 +4,7 @@ zsh completions not working? Make sure your ~/.zshrc contains the following:
 ```
 autoload -Uz compinit && compinit
 ```
+...and then restart your shell.
 ***
 Bash completions not working? Install your distribution's 'bash-completion' package or source the completion script manually.
 
@@ -21,3 +22,4 @@ Haiku:
 ```
 source /system/data/bash-completion/completions/sshyp
 ```
+...and then restart your shell.
