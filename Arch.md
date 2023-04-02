@@ -10,6 +10,6 @@ makepkg -si
 ***
 The second method is to download the *.pkg.tar.xz file from the [latest tagged release of sshyp](https://github.com/rwinkhart/sshyp/releases) and run:
 
-`sudo pacman -U <path/to/*.pkg.tar.xz/file>`
+`sudo pacman -U <path/to/*.pkg.tar.xz>`
 ***
 After using one of the methods above, sshyp is now installed - run `sshyp tweak` to get started!
