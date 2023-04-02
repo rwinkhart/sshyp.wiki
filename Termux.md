@@ -1,4 +1,6 @@
-The Termux package is no longer actively tested. Attempts to maintain compatibility are made and it should be fully functional on the latest versions of Termux+Termux:API (F-Droid versions).
+The Termux package is minimally tested. Attempts to maintain compatibility are made and it should be fully functional on the latest versions of Termux+Termux:API (F-Droid versions), but newer features are more likely to be broken than on other platforms.
+
+ZSH completions do not work by default on Termux and need to be manually sourced.
 ***
 1. Install the Termux application from [F-Droid](https://f-droid.org/en/packages/com.termux/)
 
