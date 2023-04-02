@@ -22,4 +22,6 @@ Haiku:
 ```
 source /system/data/bash-completion/completions/sshyp
 ```
-...and then restart your shell.
+...and then restart your shell. 
+
+*Please note that Bash completions are slightly more limited than ZSH completions, and as such, new entries will not be auto-completed until the completions script is re-sourced.*
