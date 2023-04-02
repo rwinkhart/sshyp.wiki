@@ -1,5 +1,3 @@
-_Please note that ZSH completions are only implemented in source and a tagged release has not yet been made - they will debut with v1.4.1._
-
 ZSH completions not working? Make sure your ~/.zshrc contains the following:
 ```
 autoload -Uz compinit && compinit
