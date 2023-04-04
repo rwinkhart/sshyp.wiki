@@ -1,4 +1,6 @@
-The Debian/Ubuntu package is actively tested on Ubuntu 22.04 LTS and has been known to work on the latest version of Debian Stable.
+The Debian/Ubuntu package is actively tested on Ubuntu 22.04 LTS. 
+
+Sync support requires OpenSSH >= 8.7, meaning **vanilla Debian is not fully supported** until the release of Debian 12. Once Ubuntu 24.04 LTS is released, the minimum supported OpenSSH version will move to 9.0.
 ***
 1. Download the *.deb file from the [latest tagged release of sshyp](https://github.com/rwinkhart/sshyp/releases)
 
