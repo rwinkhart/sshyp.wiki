@@ -8,7 +8,7 @@
 
 [Arch Linux](https://github.com/rwinkhart/sshyp/wiki/Arch)
 
-[Debian/Ubuntu Linux](https://github.com/rwinkhart/sshyp/wiki/Debian&Ubuntu)
+[Debian/Ubuntu Linux (or WSL)](https://github.com/rwinkhart/sshyp/wiki/Debian&Ubuntu)
 
 [Fedora Linux](https://github.com/rwinkhart/sshyp/wiki/Fedora)
 
