@@ -1,0 +1,13 @@
+***
+**Current Release (v1.4.2)**
+
+_high severity:_ Renaming/relocating a folder will shear all entries inside (fixed in git)
+
+_medium severity:_ It is possible to create an entry and folder of the same name under certain conditions - this situation is incompatible with "shear" and can lead to buggy behavior (fixed in git)
+
+_medium severity:_ Under WSL, two versions of Powershell are called (system-provided and manually-installed) (fixed in git)
+***
+**Source/git (future release v1.5.0)**
+
+_low severity:_ Pure-ttys are recognized as X11, which was always the case, but now throws a warning instructing the user to install xclip, which will not impact tty functionality
+***
