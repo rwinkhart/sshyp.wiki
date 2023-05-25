@@ -10,4 +10,6 @@ _medium severity:_ Under WSL, two versions of Powershell are called (system-prov
 **Source/git (future release v1.5.0)**
 
 _low severity:_ Pure-ttys are recognized as X11, which was always the case, but now throws a warning instructing the user to install xclip, which will not impact tty functionality
+
+_low severity:_ The full, non-ported/packaged version of sshyp.py will falsely throw clipboard tool warnings on non-Linux/BSD platforms
 ***
