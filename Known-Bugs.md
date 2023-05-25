@@ -11,5 +11,5 @@ _low severity:_ Attempting to copy a non-existent field (blank line) from an ent
 ***
 **Source/git (future release v1.5.0)**
 
-_low severity:_ The full, non-ported/packaged version of sshyp.py will falsely throw clipboard tool warnings on non-Linux/BSD platforms
+_low severity:_ The full, non-ported/non-packaged version of sshyp.py will falsely throw clipboard tool warnings on non-Linux/BSD platforms
 ***
