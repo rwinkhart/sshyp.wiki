@@ -11,5 +11,5 @@ _low severity:_ Attempting to copy a non-existent field (blank line) from an ent
 ***
 **Source/git (future release v1.5.0)**
 
-N/A (extensive testing needed)
+_medium severity:_ The Haiku package, as it is built with RMSERVER.py, is incompatible with the new init/tweak menus
 ***
