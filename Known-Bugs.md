@@ -3,6 +3,8 @@
 
 _high severity:_ Renaming/relocating a folder will shear all entries inside (fixed in git)
 
+_medium severity:_ Entry synchronization over IPv6 will stall and eventually fail due to a syntax error (fixed in git)
+
 _medium severity:_ It is possible to create an entry and folder of the same name under certain conditions - this situation is incompatible with "shear" and can lead to buggy behavior (fixed in git)
 
 _medium severity:_ Under WSL, two versions of Powershell are called (system-provided and manually-installed) (fixed in git)
