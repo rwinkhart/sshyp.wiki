@@ -1,6 +1,4 @@
-The Debian/Ubuntu package is actively tested on Ubuntu 22.04 LTS (standard and WSL). 
-
-_WSL warning:_ The WSL version of sshyp (as of v1.4.2) makes calls to the "new" Powershell 7.X, which **does not ship with Windows** and needs to be manually installed. sshyp v1.5.0 will correct this and use only the system-provided version of Powershell.
+The Debian/Ubuntu package is actively tested on Debian 12 (standard) and Ubuntu 22.04 (WSL).
 
 _OpenSSH warning:_ Sync support requires OpenSSH >= 8.7, meaning **Debian 12 (Bookworm)** is the minimum supported version.
 ***
