@@ -10,8 +10,4 @@ _low severity:_ Attempting to copy a non-existent field (blank line) from an ent
 **Main branch source (future release v1.5.0)**
 
 _medium severity:_ The extensions folder is not provided by the FreeBSD package, causing the extension manager to error out - needs to be addressed in packaging
-
-_medium severity:_ The extension manager does not work on Haiku due to it being a single user system and having a unique directory structure - a port-job is needed
-
-_medium severity:_ The extension manager does not work on Termux due to it having a unique directory structure - a port-job is needed
 ***
