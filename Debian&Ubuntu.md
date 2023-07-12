@@ -8,4 +8,4 @@ _OpenSSH warning:_ Sync support requires OpenSSH >= 8.7, meaning **Debian 12 (Bo
 
 2. Run `sudo dpkg -i <path/to/*.deb>; sudo apt install -f`
 
-3. sshyp is now installed - run `sshyp tweak` to get started!
+3. sshyp is now installed - run `sshyp init` to get started!
