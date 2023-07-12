@@ -6,4 +6,4 @@ The FreeBSD package is actively tested on the latest version of GhostBSD and sho
 
    ^ the install may fail if you are missing any dependencies - please install the dependencies reported by the package manager and try again
 
-3. sshyp is now installed - run `sshyp tweak` to get started!
+3. sshyp is now installed - run `sshyp init` to get started!
