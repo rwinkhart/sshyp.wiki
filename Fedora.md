@@ -6,6 +6,6 @@ This package may be install-able on other Red Hat-based distributions, but it is
 
 2. Run `sudo dnf localinstall <path/to/*.rpm>`
 
-3. sshyp is now installed - run `sshyp tweak` to get started!
+3. sshyp is now installed - run `sshyp init` to get started!
 
 
