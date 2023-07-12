@@ -10,4 +10,4 @@ Please note that sshyp for Haiku is targeting release R1 Beta 4 (64-bit). Previo
 
    Run `pkgman install <path/to/*.hpkg>`
 
-3. sshyp is now installed - run `sshyp tweak` to get started!
+3. sshyp is now installed - run `sshyp init` to get started!
