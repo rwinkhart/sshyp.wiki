@@ -12,4 +12,4 @@ The Termux package is minimally tested. Attempts to maintain compatibility are m
 
 4. From within Termux, run `dpkg -i sshyp.deb; pkg install -f`
 
-5. sshyp is now installed - run `sshyp tweak` to get started!
+5. sshyp is now installed - run `sshyp init` to get started!
