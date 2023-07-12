@@ -6,4 +6,4 @@ git clone https://aur.archlinux.org/sshyp.git
 cd sshyp
 makepkg -si
 ```
-sshyp is now installed - run `sshyp tweak` to get started!
+sshyp is now installed - run `sshyp init` to get started!
