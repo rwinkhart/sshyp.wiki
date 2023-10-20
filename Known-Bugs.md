@@ -13,5 +13,5 @@ _medium severity (usability):_ Auto-generated gpg keys are not always properly s
 
 _medium severity (usability):_ Auto-generated gpg keys are not always properly saved to the config file
 
-_low severity (usability):_ Errors are sometimes thrown when clearing the clipboard (cause currently unknown)
+_low severity (usability):_ Errors are sometimes thrown when clearing the clipboard due to printf formatting directives
 ***
