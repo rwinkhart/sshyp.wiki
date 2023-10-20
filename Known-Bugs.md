@@ -11,7 +11,7 @@ _low severity (usability):_ Custom gpg keys are incorrectly saved to the config 
 ***
 **Main branch source (future release v1.5.1)**
 
-_low severity (usability):_ Custom gpg keys are incorrectly saved to the config file if they contain colon characters, as these are interpreted as '\x3a'
+_high severity (usability):_ Clipboard clearing only works properly on Wayland
 
-_low severity (usability):_ Clipboard clearing fails if the copied string contains printf directives
+_low severity (usability):_ Custom gpg keys are incorrectly saved to the config file if they contain colon characters, as these are interpreted as '\x3a'
 ***
