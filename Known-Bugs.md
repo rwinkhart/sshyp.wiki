@@ -13,5 +13,5 @@ _low severity (usability):_ Custom gpg keys are incorrectly saved to the config 
 
 _low severity (usability):_ Custom gpg keys are incorrectly saved to the config file if they contain colon characters, as these are interpreted as '\x3a'
 
-_low severity (usability):_ Errors are sometimes thrown when clearing the clipboard due to printf formatting directives
+_low severity (usability):_ Clipboard clearing fails if the copied string contains printf directives
 ***
