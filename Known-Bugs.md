@@ -1,5 +1,5 @@
 ***
-**Current Release (v1.5.0)**
+**Current release (v1.5.0)**
 
 _high severity (security):_ On Wayland, clipboard contents are leaked into the process list (fixed in main branch)
 
