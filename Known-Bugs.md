@@ -13,5 +13,5 @@ _low severity (usability):_ Custom gpg keys are incorrectly saved to the config 
 ***
 **Main branch source (future release v1.5.1)**
 
-_low severity (usability):_ Custom gpg keys are incorrectly saved to the config file if they contain colon (:) or backslash (\\) characters, as these are interpreted as '\x3a' and '\x5c', respectively
+_None? Better test more._
 ***
