@@ -1,9 +1,9 @@
 ***
-**Current release (v1.5.0)**
+**Current release (v1.5.1)**
 
-_low severity (usability):_ Extensions fail to install on some platforms (the extensions folder is missing)
+_low severity (usability):_ Extensions fail to uninstall on Busybox environments (such as Alpine Linux) (fixed in main branch)
 ***
 **Main branch source (future release v1.5.2)**
 
-_low severity (usability):_ Extensions fail to install on some platforms (the extensions folder is missing)
+_None? Better keep testing..._
 ***
