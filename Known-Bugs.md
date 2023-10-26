@@ -5,9 +5,9 @@ _low severity (usability):_ Extensions fail to uninstall on Busybox environments
 
 _low severity (usability):_ When clearing the clipboard on Termux (Android), a set of single quotes is copied to the clipboard (fixed in main branch)
 
-_low severity (usability):_ If the same entry field is copied multiple times within 30 seconds, empty clipboard warnings may be shown to the user (confirmed on Wayland)
+_low severity (usability):_ (Wayland) If the same entry field is copied multiple times within 30 seconds, empty clipboard warnings may be shown to the user (fixed in main branch)
 ***
 **Main branch source (future release v1.5.2)**
 
-_low severity (usability):_ If the same entry field is copied multiple times within 30 seconds, empty clipboard warnings may be shown to the user (confirmed on Wayland)
+_None? Better keep testing..._
 ***
