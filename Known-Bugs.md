@@ -10,6 +10,8 @@ _low severity (usability):_ (Wayland) If the same entry field is copied multiple
 _low severity (usability):_ If a valid pinentry program is not found, sshyp crashes during gpg key generation (fixed in main branch)
 
 _low severity (usability):_ The transition from the init menu to the tweak menu results in an error on Alpine Linux 3.19 (fixed in main branch)
+
+_low severity (usability):_ Device ID registration fails upon ID creation (but succeeds upon first synchronization) (fixed in main branch)
 ***
 **Main branch source (future release v1.5.2)**
 
