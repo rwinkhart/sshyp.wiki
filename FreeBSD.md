@@ -1,4 +1,4 @@
-The FreeBSD package is actively tested on the latest version of GhostBSD and should be fully functional on at least FreeBSD 13+.
+The FreeBSD package is actively tested on the latest version of FreeBSD 14 and should be fully functional on at least FreeBSD 13+.
 ***
 1. Download the *.pkg file from the [latest tagged release of sshyp](https://github.com/rwinkhart/sshyp/releases)
 
