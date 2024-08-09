@@ -1,9 +1,9 @@
-[Installation Instructions](https://github.com/rwinkhart/sshyp/wiki/Installation)
+[Installation Instructions](https://github.com/rwinkhart/sshyp/blob/main/wiki/install.md)
 
-[Usage Instructions](https://github.com/rwinkhart/sshyp/wiki/Usage)
+[Usage Instructions](https://github.com/rwinkhart/sshyp/blob/main/wiki/usage.md)
 
-[Shell Completions Troubleshooting](https://github.com/rwinkhart/sshyp/wiki/Completions)
+[Shell Completions Troubleshooting](https://github.com/rwinkhart/sshyp/blob/main/wiki/completions.md)
 
-[Clipboard Troubleshooting](https://github.com/rwinkhart/sshyp/wiki/Clipboard-Troubleshooting)
+[Clipboard Troubleshooting](https://github.com/rwinkhart/sshyp/blob/main/wiki/clipboard.md)
 
-[Known Bugs](https://github.com/rwinkhart/sshyp/wiki/Known-Bugs)
+[Known Bugs](https://github.com/rwinkhart/sshyp/blob/main/wiki/bugs.md)
