@@ -1,3 +1,5 @@
+[Postmortem of sshyp](https://github.com/rwinkhart/sshyp/blob/main/wiki/postmortem.md)
+
 [Installation Instructions](https://github.com/rwinkhart/sshyp/blob/main/wiki/install.md)
 
 [Usage Instructions](https://github.com/rwinkhart/sshyp/blob/main/wiki/usage.md)
